@@ -1,7 +1,7 @@
 <p align="center"><img src="icon.png" width="112" alt="RUH"></p>
 <h1 align="center">RUH: nasheeds, Quran and podcasts</h1>
 <p align="center">Free apps for every device. Background play, offline downloads, home-screen widgets and lock-screen controls.<br>
-Prefer the browser? Open <a href="https://ruh-apps.pages.dev">ruh-apps.pages.dev</a>.</p>
+Prefer the browser? Open <a href="https://ruh.us.kg">ruh.us.kg</a>.</p>
 
 ## Download
 
