@@ -7,14 +7,14 @@ Prefer the browser? Open <a href="https://ruh.us.kg">ruh.us.kg</a>.</p>
 
 | Device | Download | Notes |
 |---|---|---|
-| **Android** | [RUH-Android.apk](https://github.com/muneebwanee/ruh-releases/releases/latest/download/RUH-Android.apk) | Android 7+. Allow "Install unknown apps" for your browser when asked. |
-| **Windows** | [RUH-Windows-x64.exe](https://github.com/muneebwanee/ruh-releases/releases/latest/download/RUH-Windows-x64.exe) | Windows 10/11. On "Windows protected your PC" click *More info → Run anyway*. |
-| Windows on ARM | [RUH-Windows-arm64.exe](https://github.com/muneebwanee/ruh-releases/releases/latest/download/RUH-Windows-arm64.exe) | Surface Pro X, Snapdragon laptops. |
-| **Mac** | [RUH-Mac.dmg](https://github.com/muneebwanee/ruh-releases/releases/latest/download/RUH-Mac.dmg) | Apple silicon and Intel. First launch: right-click RUH → *Open*. |
-| **Linux** | [AppImage x86_64](https://github.com/muneebwanee/ruh-releases/releases/latest/download/RUH-Linux-x86_64.AppImage) · [.deb amd64](https://github.com/muneebwanee/ruh-releases/releases/latest/download/RUH-Linux-amd64.deb) | `chmod +x` the AppImage, or `sudo apt install ./RUH-Linux-amd64.deb`. |
-| Linux ARM64 | [AppImage arm64](https://github.com/muneebwanee/ruh-releases/releases/latest/download/RUH-Linux-arm64.AppImage) · [.deb arm64](https://github.com/muneebwanee/ruh-releases/releases/latest/download/RUH-Linux-arm64.deb) | Raspberry Pi 4/5 and other ARM boards. |
-| **iPhone & iPad** | [RUH-iPhone-iPad.ipa](https://github.com/muneebwanee/ruh-releases/releases/latest/download/RUH-iPhone-iPad.ipa) | Unsigned. Install with Sideloadly or AltStore, or use Safari → Share → *Add to Home Screen*. |
+| **Android** | [Download APK](https://ruh.us.kg/download?f=RUH-Android.apk) | Android 7+. Allow "Install unknown apps" for your browser when asked. |
+| **Windows** | [Download .exe](https://ruh.us.kg/download?f=RUH-Windows-x64.exe) | Windows 10/11. On "Windows protected your PC" click *More info → Run anyway*. |
+| Windows on ARM | [Download .exe (ARM)](https://ruh.us.kg/download?f=RUH-Windows-arm64.exe) | Surface Pro X, Snapdragon laptops. |
+| **Mac** | [Download .dmg](https://ruh.us.kg/download?f=RUH-Mac.dmg) | Apple silicon and Intel. First launch: right-click RUH → *Open*. |
+| **Linux** | [AppImage x86_64](https://ruh.us.kg/download?f=RUH-Linux-x86_64.AppImage) · [.deb amd64](https://ruh.us.kg/download?f=RUH-Linux-amd64.deb) | `chmod +x` the AppImage, or `sudo apt install ./RUH-*-Linux-amd64.deb`. |
+| Linux ARM64 | [AppImage arm64](https://ruh.us.kg/download?f=RUH-Linux-arm64.AppImage) · [.deb arm64](https://ruh.us.kg/download?f=RUH-Linux-arm64.deb) | Raspberry Pi 4/5 and other ARM boards. |
+| **iPhone & iPad** | [Download .ipa](https://ruh.us.kg/download?f=RUH-iPhone-iPad.ipa) | Unsigned. Install with Sideloadly or AltStore, or use Safari → Share → *Add to Home Screen*. |
 
-All versions and release notes: [Releases](https://github.com/muneebwanee/ruh-releases/releases).
+Every file carries its version number (for example `RUH-1.0.5-Android.apk`). The links above always give the newest one. All versions and release notes: [Releases](https://github.com/muneebwanee/ruh-releases/releases).
 
 This repository only hosts the installers. The apps have no ads and need no account.
